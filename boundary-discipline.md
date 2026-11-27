@@ -2,7 +2,6 @@
 name: Boundary discipline
 description: "Use when wiring validation, error handling, or framework adapters."
 tags: [Robustness]
-source: https://app.notion.com/p/41b019c963d081d2b1edf0807a4ea272
 ---
 
 # Boundary discipline

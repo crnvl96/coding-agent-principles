@@ -2,7 +2,6 @@
 name: Laziness protocol
 description: "Use when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading."
 tags: [Simplicity]
-source: https://app.notion.com/p/41b019c963d081fa98a3d5fd9fec8981
 ---
 
 # Laziness protocol

@@ -1,7 +1,6 @@
 ---
 name: Coding agent principles
 description: "Router for the coding-agent principles. Use at the start of any coding task (planning, implementing, refactoring, reviewing, testing, committing, writing the reply) to pick which principle skills to load by trigger. Also sets the autonomy and reply-writing rules."
-source: https://app.notion.com/p/41b019c963d08176a62fcd9994a91023
 ---
 
 # Coding agent principles

@@ -2,7 +2,6 @@
 name: Unslop
 description: "Use to write or edit any prose (docs, PR descriptions, commit messages, replies to the user) so it reads without AI patterns."
 tags: [Experience]
-source: https://app.notion.com/p/41b019c963d0810d8020c9f44816bd58
 ---
 
 # Unslop

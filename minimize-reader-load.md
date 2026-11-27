@@ -2,7 +2,6 @@
 name: Minimize reader load
 description: "Use when reviewing or shaping code that is hard to trace, choosing abstractions, or managing hidden or mutable state."
 tags: [Clarity]
-source: https://app.notion.com/p/41b019c963d081fd9ddadafe6e6b84c3
 ---
 
 # Minimize reader load

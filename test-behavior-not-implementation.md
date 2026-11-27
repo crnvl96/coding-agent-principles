@@ -2,7 +2,6 @@
 name: Test behavior not implementation
 description: "Use when you write, change, or keep a test."
 tags: [Proof]
-source: https://app.notion.com/p/41b019c963d081c9977dc7cbb4cad4a4
 ---
 
 # Test behavior not implementation

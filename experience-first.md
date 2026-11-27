@@ -2,7 +2,6 @@
 name: Experience first
 description: "Use when making product, UX, API usability, or feature-scope tradeoffs, when planning or designing features, and when weighing the experience of developers and future maintainers."
 tags: [Experience]
-source: https://app.notion.com/p/41b019c963d081a785a6cb6c21bb9b4a
 ---
 
 # Experience first

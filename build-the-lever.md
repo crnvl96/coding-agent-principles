@@ -2,7 +2,6 @@
 name: Build the lever
 description: "Use for any non-trivial work, not just bulk work (edits, migrations, analyses, checks): build a codemod, generator, or script instead of doing it by hand. The bar is triviality, not repetition."
 tags: [Leverage]
-source: https://app.notion.com/p/41b019c963d0813ea63ec02529be59ae
 ---
 
 # Build the lever

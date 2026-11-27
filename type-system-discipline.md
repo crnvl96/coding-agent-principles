@@ -2,7 +2,6 @@
 name: Type system discipline
 description: "Use when designing types, reviewing a function signature, or writing code in any statically-typed language."
 tags: [Robustness, Clarity]
-source: https://app.notion.com/p/41b019c963d08113a4b7fba28d692886
 ---
 
 # Type system discipline

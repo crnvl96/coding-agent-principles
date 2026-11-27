@@ -2,7 +2,6 @@
 name: Sequence verifiable units
 description: "Use when implementing, refactoring or rewriting a design with clear phase boundaries, and when making git commits or creating pull requests."
 tags: [Proof, Leverage]
-source: https://app.notion.com/p/41b019c963d08130985df6b7aa6a14d2
 ---
 
 # Sequence verifiable units

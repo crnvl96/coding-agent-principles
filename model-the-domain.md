@@ -2,7 +2,6 @@
 name: Model the domain
 description: "Use when writing stateful logic, when code branches a lot or repeats a shape assumption across files, or when the domain should be encoded in a structure (state machine, typed model, table or registry, reducer, boundary, the right collection) instead of scattered conditionals."
 tags: [Clarity]
-source: https://app.notion.com/p/41b019c963d0813a9477fcf6cca5a9a4
 ---
 
 # Model the domain

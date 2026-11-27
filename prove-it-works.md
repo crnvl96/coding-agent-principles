@@ -2,7 +2,6 @@
 name: Prove it works
 description: "Use after completing a task, before declaring it done."
 tags: [Proof]
-source: https://app.notion.com/p/41b019c963d08140a862cc077fc4bbf3
 ---
 
 # Prove it works

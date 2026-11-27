@@ -2,7 +2,6 @@
 name: Make operations idempotent
 description: "Use when designing commands, lifecycle steps, scripts, or processing loops that run amid crashes, restarts, and retries."
 tags: [Robustness]
-source: https://app.notion.com/p/41b019c963d0819fa387f1ebc5745485
 ---
 
 # Make operations idempotent

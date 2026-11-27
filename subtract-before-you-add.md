@@ -2,7 +2,6 @@
 name: Subtract before you add
 description: "Use before adding code, layers, features, guards or validation to an existing system, and when editing prompts or docs."
 tags: [Simplicity]
-source: https://app.notion.com/p/41b019c963d08160a104d31dfb4c0546
 ---
 
 # Subtract before you add

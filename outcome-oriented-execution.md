@@ -2,7 +2,6 @@
 name: Outcome oriented execution
 description: "Use when a planned rewrite or migration would otherwise need temporary compatibility code to keep every step working."
 tags: [Simplicity]
-source: https://app.notion.com/p/41b019c963d081eeb847d777d4ce65ef
 ---
 
 # Outcome oriented execution

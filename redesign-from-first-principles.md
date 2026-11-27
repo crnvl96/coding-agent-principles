@@ -2,7 +2,6 @@
 name: Redesign from first principles
 description: "Use when integrating a new requirement into an existing design or structure."
 tags: [Simplicity]
-source: https://app.notion.com/p/41b019c963d0815aa5e3daf0960d9daf
 ---
 
 # Redesign from first principles
