@@ -9,15 +9,15 @@ The Principles ground every trigger. In your reply, name each principle that sha
 
 ## Principles
 
-At the start of every coding task, query the rows of the Principle skills database below. Reading this page or the database link alone is not enough. Retrieve every row's Skill name, Description, and page URL, including all pages of results. Do not use a filtered view or search results as a substitute for the full list.
+At the start of every coding task, read the full table of principle skills below. Reading this page alone is not enough. Retrieve every row's Skill name, Tags, Description, and linked file.
 
-Use each Description to decide whether the principle applies. Load the full skill page for every matching trigger before doing that work. Recheck the descriptions as the task changes phase or scope, and load any newly applicable principles. Use the Notion skill or page-reading tools available in your environment.
+Use each Description to decide whether the principle applies. Open the linked file for every matching trigger before doing that work. Recheck the descriptions as the task changes phase or scope, and load any newly applicable principles.
 
-If you cannot retrieve the complete list or read a needed skill, say what you could not access. Do not assume that no principles apply.
+If you cannot read a needed principle file, say what you could not access. Do not assume that no principles apply.
 
 ### Intentions
 
-Each principle protects one or two intentions. The Tags property of each row in the Principle skills database below lists them.
+Each principle protects one or two intentions. The Tags column of each row in the table below lists them.
 
 - **Simplicity.** The smallest change and design.
 - **Robustness.** Holds up under concurrency, retries, and bad input.
