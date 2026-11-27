@@ -2,6 +2,7 @@
 name: Model the domain
 description: "Use when writing stateful logic, when code branches a lot or repeats a shape assumption across files, or when the domain should be encoded in a structure (state machine, typed model, table or registry, reducer, boundary, the right collection) instead of scattered conditionals."
 tags: [Clarity]
+disable-model-invocation: true
 ---
 
 # Model the domain

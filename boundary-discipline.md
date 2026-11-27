@@ -2,6 +2,7 @@
 name: Boundary discipline
 description: "Use when wiring validation, error handling, or framework adapters."
 tags: [Robustness]
+disable-model-invocation: true
 ---
 
 # Boundary discipline

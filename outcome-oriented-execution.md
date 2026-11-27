@@ -2,6 +2,7 @@
 name: Outcome oriented execution
 description: "Use when a planned rewrite or migration would otherwise need temporary compatibility code to keep every step working."
 tags: [Simplicity]
+disable-model-invocation: true
 ---
 
 # Outcome oriented execution

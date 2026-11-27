@@ -2,6 +2,7 @@
 name: Make operations idempotent
 description: "Use when designing commands, lifecycle steps, scripts, or processing loops that run amid crashes, restarts, and retries."
 tags: [Robustness]
+disable-model-invocation: true
 ---
 
 # Make operations idempotent

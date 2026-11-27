@@ -2,6 +2,7 @@
 name: Minimize reader load
 description: "Use when reviewing or shaping code that is hard to trace, choosing abstractions, or managing hidden or mutable state."
 tags: [Clarity]
+disable-model-invocation: true
 ---
 
 # Minimize reader load

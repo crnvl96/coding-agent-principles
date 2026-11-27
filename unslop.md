@@ -2,6 +2,7 @@
 name: Unslop
 description: "Use to write or edit any prose (docs, PR descriptions, commit messages, replies to the user) so it reads without AI patterns."
 tags: [Experience]
+disable-model-invocation: true
 ---
 
 # Unslop

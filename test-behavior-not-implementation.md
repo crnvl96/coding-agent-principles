@@ -2,6 +2,7 @@
 name: Test behavior not implementation
 description: "Use when you write, change, or keep a test."
 tags: [Proof]
+disable-model-invocation: true
 ---
 
 # Test behavior not implementation

@@ -2,6 +2,7 @@
 name: Type system discipline
 description: "Use when designing types, reviewing a function signature, or writing code in any statically-typed language."
 tags: [Robustness, Clarity]
+disable-model-invocation: true
 ---
 
 # Type system discipline

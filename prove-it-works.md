@@ -2,6 +2,7 @@
 name: Prove it works
 description: "Use after completing a task, before declaring it done."
 tags: [Proof]
+disable-model-invocation: true
 ---
 
 # Prove it works

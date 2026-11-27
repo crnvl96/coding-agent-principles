@@ -2,6 +2,7 @@
 name: Laziness protocol
 description: "Use when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading."
 tags: [Simplicity]
+disable-model-invocation: true
 ---
 
 # Laziness protocol

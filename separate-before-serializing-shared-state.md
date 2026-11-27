@@ -2,6 +2,7 @@
 name: Separate before serializing shared state
 description: "Use when concurrent actors might write to the same file, branch, key, or state object, or when slicing a scope into small features, breaking an epic into tickets, or a ticket into subtasks."
 tags: [Robustness, Leverage]
+disable-model-invocation: true
 ---
 
 # Separate before serializing shared state

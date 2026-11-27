@@ -2,6 +2,7 @@
 name: Redesign from first principles
 description: "Use when integrating a new requirement into an existing design or structure."
 tags: [Simplicity]
+disable-model-invocation: true
 ---
 
 # Redesign from first principles

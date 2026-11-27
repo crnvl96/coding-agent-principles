@@ -2,6 +2,7 @@
 name: Foundational thinking
 description: "Use when deciding what to build first in a multi-step task: shared scaffolding such as CI, test infrastructure and shared types, and the core data shape, before any feature logic."
 tags: [Leverage]
+disable-model-invocation: true
 ---
 
 # Foundational thinking

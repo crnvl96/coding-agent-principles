@@ -2,6 +2,7 @@
 name: Subtract before you add
 description: "Use before adding code, layers, features, guards or validation to an existing system, and when editing prompts or docs."
 tags: [Simplicity]
+disable-model-invocation: true
 ---
 
 # Subtract before you add

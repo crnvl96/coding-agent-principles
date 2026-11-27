@@ -2,6 +2,7 @@
 name: Experience first
 description: "Use when making product, UX, API usability, or feature-scope tradeoffs, when planning or designing features, and when weighing the experience of developers and future maintainers."
 tags: [Experience]
+disable-model-invocation: true
 ---
 
 # Experience first
